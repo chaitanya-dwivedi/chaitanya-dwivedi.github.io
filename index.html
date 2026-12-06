@@ -86,7 +86,7 @@
       <ul class="news-list">
         <li class="news-item">
           <span class="news-date">Dec 2026</span>
-          <div><strong>InfiX AI</strong> (<a href="https://arxiv.org/abs/2611.41324" target="_blank" rel="noopener">arXiv:2611.41324</a>) cites <strong>Expert Upcycling</strong> in the progressive MoE expansion paradigm behind its 209B-parameter frontier model <strong>InfiX-V1</strong>.</div>
+          <div><strong>InfiX AI</strong> (<a href="https://arxiv.org/abs/2611.41324" target="_blank" rel="noopener">arXiv:2611.41324</a>) cites <strong>Expert Upcycling</strong> among works motivating the progressive MoE expansion paradigm behind its 209B-parameter frontier model <strong>InfiX-V1</strong> (~8&times; intelligence per compute; <a href="https://infix.io/news/infix-v1-launch" target="_blank" rel="noopener">launch announcement</a> reports &ldquo;a training compute cost of only around US$1 million,&rdquo; &ldquo;lowering the training threshold from tens of millions of dollars to the million-dollar level,&rdquo; and cutting cost &ldquo;to roughly 30% of conventional training at the same scale&rdquo;).</div>
         </li>
         <li class="news-item">
           <span class="news-date">Nov 2026</span>
@@ -198,7 +198,7 @@
             <div class="theme-meta">IFM &middot; Rufus &middot; Expert Upcycling</div>
           </div>
           <p class="theme-body">
-            Applied scaling laws and model-hardware codesign to design the sparsity and attention architecture for Amazon Rufus&rsquo;s ~trillion-parameter scale ultra-sparse MoE under quality and serving constraints, resolving multi-head latent attention (MLA) and virtual pipeline parallelism bottlenecks to achieve <strong>2&times; cluster MFU</strong>, <strong>50% lower serving latency</strong>, and a +22% quality gain over the prior production baseline, while reactivating <strong>75% of dormant experts</strong> (up to +10% downstream quality). Developed gradient-guided <a href="https://arxiv.org/abs/2604.19835" target="_blank" rel="noopener">Expert Upcycling</a> (-32% GPU-hours; adopted by <a href="https://arxiv.org/abs/2610.13370" target="_blank" rel="noopener">EPFL</a> and cited in 209B <a href="https://arxiv.org/abs/2611.41324" target="_blank" rel="noopener">InfiX-V1</a>) and study recurrent-depth MoE growth alongside KV-cache sharing for memory-efficient long-context inference.
+            Applied scaling laws and model-hardware codesign to design the sparsity and attention architecture for Amazon Rufus&rsquo;s ~trillion-parameter scale ultra-sparse MoE under quality and serving constraints, resolving multi-head latent attention (MLA) and virtual pipeline parallelism bottlenecks to achieve <strong>2&times; cluster MFU</strong>, <strong>50% lower serving latency</strong>, and a +22% quality gain over the prior production baseline, while reactivating <strong>75% of dormant experts</strong> (up to +10% downstream quality). Developed gradient-guided <a href="https://arxiv.org/abs/2604.19835" target="_blank" rel="noopener">Expert Upcycling</a> (-32% GPU-hours; adopted by <a href="https://arxiv.org/abs/2610.13370" target="_blank" rel="noopener">EPFL</a> and cited in 209B <a href="https://arxiv.org/abs/2611.41324" target="_blank" rel="noopener">InfiX-V1</a>, which <a href="https://infix.io/news/infix-v1-launch" target="_blank" rel="noopener">reported</a> &ldquo;a training compute cost of only around US$1 million,&rdquo; lowering costs from tens of millions) and study recurrent-depth MoE growth alongside KV-cache sharing for memory-efficient long-context inference.
           </p>
         </article>
 
@@ -269,7 +269,7 @@
           </div>
           <div class="pub-title">Expert Upcycling: Shifting the Compute-Efficient Frontier of Mixture-of-Experts</div>
           <div class="pub-authors"><strong>Chaitanya Dwivedi</strong>, Binxuan Huang, Himanshu Gupta, Pratik Jayarao, Neeraj Varshney, Bing Yin</div>
-          <p class="pub-summary">Gradient-guided MoE capacity expansion at fixed active compute per token, matching from-scratch validation loss with <strong>32% fewer GPU-hours</strong> (adopted by <a href="https://arxiv.org/abs/2610.13370" target="_blank" rel="noopener">EPFL</a>; cited in 209B <a href="https://arxiv.org/abs/2611.41324" target="_blank" rel="noopener">InfiX-V1</a>).</p>
+          <p class="pub-summary">Gradient-guided MoE capacity expansion at fixed active compute per token, matching from-scratch validation loss with <strong>32% fewer GPU-hours</strong> (adopted by <a href="https://arxiv.org/abs/2610.13370" target="_blank" rel="noopener">EPFL</a>; cited in 209B <a href="https://arxiv.org/abs/2611.41324" target="_blank" rel="noopener">InfiX-V1</a>, <a href="https://infix.io/news/infix-v1-launch" target="_blank" rel="noopener">reporting</a> &ldquo;only around US$1 million&rdquo; vs. tens of millions, ~8&times; IPC).</p>
           <div class="pub-links">
             <a class="pill-link" href="https://arxiv.org/abs/2604.19835" target="_blank" rel="noopener">Paper</a>
             <a class="pill-link" href="https://github.com/amazon-science/expert-upcycling" target="_blank" rel="noopener">Code</a>
